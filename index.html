@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title class="i18n" data-en="GAIA - Eco-friendly Project for Earth" data-ko="GAIA - 지구를 위한 친환경 프로젝트">GAIA -
+    Eco-friendly Project for Earth</title>
+  <!-- Lucide Icons for modern UI icons -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+
+<body>
+  <header>
+    <div class="logo">
+      <img src="/logo_gaia.png" alt="GAIA Logo">
+      <span>GAIA</span>
+    </div>
+    <nav>
+      <ul>
+        <li><a href="#home" class="i18n" data-en="Home" data-ko="홈">Home</a></li>
+        <li><a href="#token" class="i18n" data-en="Token" data-ko="가이아 토큰 소개">Token</a></li>
+        <li><a href="#brainstorming" class="i18n" data-en="Solutions" data-ko="브레인스토밍 룸">Solutions</a></li>
+        <li><a href="#community" class="i18n" data-en="Community" data-ko="파이오니어 커뮤니티">Community</a></li>
+        <li class="dropdown">
+          <a href="#" class="i18n dropbtn" data-en="Fun" data-ko="즐기기">Fun</a>
+          <div class="dropdown-content">
+            <a href="#tetris" class="i18n" data-en="Tetris" data-ko="테트리스">Tetris</a>
+          </div>
+        </li>
+        <li class="dropdown">
+          <a href="#" class="i18n dropbtn" data-en="Gaia-Token" data-ko="가이아 토큰">Gaia-Token</a>
+          <div class="dropdown-content">
+            <a href="#token-issue" class="i18n" data-en="Token Issue" data-ko="토큰 발행">Token Issue</a>
+            <a href="#token-dist" class="i18n" data-en="Token Dist" data-ko="토큰 분배">Token Dist</a>
+            <a href="#token-transfer" class="i18n" data-en="Token Transfer" data-ko="토큰 전송">Token Transfer</a>
+          </div>
+        </li>
+      </ul>
+    </nav>
+    <div class="header-actions">
+      <div class="lang-switcher">
+        <button id="lang-en" class="active">EN</button>
+        <span class="divider">|</span>
+        <button id="lang-ko">KO</button>
+      </div>
+      <a href="#token" class="cta-button i18n" data-en="Get Started" data-ko="시작하기"
+        style="padding: 0.6rem 1.5rem; font-size: 0.9rem; text-decoration: none; display: inline-block;">Get Started</a>
+    </div>
+  </header>
+
+  <main id="home">
+    <section class="hero">
+      <div class="hero-image-container">
+        <img src="/hero-earth.png" alt="Earth" style="width: 100%; height: auto;">
+      </div>
+      <div class="hero-content">
+        <h1 class="i18n" data-en="Brainstorming for<br>the Future of Earth" data-ko="지구의 미래를 위한<br>브레인스토밍">Brainstorming
+          for<br>the Future of Earth</h1>
+        <p class="i18n"
+          data-en="The GAIA project, based on the Pi Network, combines AI and community wisdom to create a cleaner planet."
+          data-ko="파이 네트워크 기반의 가이아(GAIA) 프로젝트는 인공지능과 커뮤니티의 지혜를 모아 더 깨끗한 지구를 만듭니다.">The GAIA project, based on the Pi
+          Network, combines AI and community wisdom to create a cleaner planet.</p>
+        <div class="cta-group">
+          <a href="#token" class="cta-button i18n" data-en="Join Project" data-ko="프로젝트 참여하기"
+            style="text-decoration: none; display: inline-block;">Join Project</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="token" class="token-intro fade-in">
+      <div class="section-title">
+        <h2 class="i18n" data-en="Introducing GAIA Token" data-ko="가이아 토큰 소개">Introducing GAIA Token</h2>
+        <p class="i18n" data-en="Pi Network Eco-Token proving the value of eco-friendly activities"
+          data-ko="친환경 활동의 가치를 증명하는 파이 네트워크 에코 토큰">Pi Network Eco-Token proving the value of eco-friendly activities</p>
+      </div>
+      <div class="grid-container">
+        <div class="card">
+          <i data-lucide="leaf"></i>
+          <h3 class="i18n" data-en="Eco Rewards" data-ko="친환경 리워드">Eco Rewards</h3>
+          <p class="i18n"
+            data-en="Participate in real carbon reduction activities like reducing plastic and planting trees to earn tokens."
+            data-ko="플라스틱 줄이기, 나무 심기 등 실질적인 탄소 저감 활동에 참여하고 토큰을 보상받으세요.">Participate in real carbon reduction activities
+            like reducing plastic and planting trees to earn tokens.</p>
+        </div>
+        <div class="card">
+          <i data-lucide="shield-check"></i>
+          <h3 class="i18n" data-en="Transparent Governance" data-ko="투명한 거버넌스">Transparent Governance</h3>
+          <p class="i18n"
+            data-en="Major decisions for the Gaia project are made through transparent voting by token holders."
+            data-ko="가이아 프로젝트의 주요 결정권은 토큰 홀더들의 투명한 투표를 통해 이루어집니다.">Major decisions for the Gaia project are made through
+            transparent voting by token holders.</p>
+        </div>
+        <div class="card">
+          <i data-lucide="zap"></i>
+          <h3 class="i18n" data-en="Pi Ecosystem Link" data-ko="파이 생태계 연결">Pi Ecosystem Link</h3>
+          <p class="i18n"
+            data-en="Integrated with real-life payments based on the strong security and scalability of the Pi Network."
+            data-ko="파이 네트워크의 강력한 보안과 확장성을 바탕으로 실생활 결제와 연동됩니다.">Integrated with real-life payments based on the strong
+            security and scalability of the Pi Network.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="brainstorming" class="brainstorm-room fade-in" style="background-color: var(--off-white);">
+      <div class="section-title">
+        <h2 class="i18n" data-en="Brainstorming Room" data-ko="브레인스토밍 룸">Brainstorming Room</h2>
+        <p class="i18n" data-en="A space where ideas to save the Earth become reality"
+          data-ko="지구를 구하는 아이디어들이 현실이 되는 공간">A space where ideas to save the Earth become reality</p>
+      </div>
+      <div class="grid-container">
+        <div class="card">
+          <i data-lucide="lightbulb"></i>
+          <h3 class="i18n" data-en="Idea Proposals" data-ko="아이디어 제안">Idea Proposals</h3>
+          <p class="i18n" data-en="Propose new eco-friendly solutions and discuss them with pioneers worldwide."
+            data-ko="새로운 친환경 솔루션을 제안하고 전 세계 파이오니어들과 논의하세요.">Propose new eco-friendly solutions and discuss them with
+            pioneers worldwide.</p>
+        </div>
+        <div class="card">
+          <i data-lucide="users"></i>
+          <h3 class="i18n" data-en="Real-time Discussion" data-ko="실시간 토론">Real-time Discussion</h3>
+          <p class="i18n" data-en="Get matched with experts to refine your ideas and develop them into projects."
+            data-ko="분야별 전문가와 매칭되어 아이디어를 구체화하고 프로젝트로 발전시킵니다.">Get matched with experts to refine your ideas and develop
+            them into projects.</p>
+        </div>
+        <div class="card">
+          <i data-lucide="award"></i>
+          <h3 class="i18n" data-en="Best Idea Selection" data-ko="우수 제안 선정">Best Idea Selection</h3>
+          <p class="i18n" data-en="The best ideas selected each month receive funding from the Gaia Fund."
+            data-ko="매달 선정된 최고의 아이디어에는 가이아 펀드의 지원금이 지급됩니다.">The best ideas selected each month receive funding from the
+            Gaia Fund.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="community" class="pioneer-community fade-in">
+      <div class="section-title">
+        <h2 class="i18n" data-en="Pioneer Community" data-ko="파이오니어 커뮤니티">Pioneer Community</h2>
+        <p class="i18n" data-en="Eco-solidarity with over 50 million pioneers worldwide"
+          data-ko="전 세계 5,000만 파이오니어와 함께하는 친환경 연대">Eco-solidarity with over 50 million pioneers worldwide</p>
+      </div>
+      <div style="text-align: center; max-width: 800px; margin: 0 auto;">
+        <p class="i18n"
+          data-en="Gaia believes in the power of community. We aim to become the largest digital network protecting the Earth environment through technology."
+          data-ko="가이아는 커뮤니티의 힘을 믿습니다. 우리는 기술로 하나 되어 지구 환경을 보호하는 가장 큰 디지털 네트워크가 되고자 합니다." style="margin-bottom: 2rem;">
+          Gaia believes in the power of community. We aim to become the largest digital network protecting the Earth
+          environment through technology.</p>
+        <button class="cta-button i18n" data-en="Join Community" data-ko="커뮤니티 가입하기">Join Community</button>
+      </div>
+    </section>
+
+
+    <section id="tetris" class="tetris-game fade-in">
+      <div class="section-title">
+        <h2 class="i18n" data-en="Eco Tetris" data-ko="에코 테트리스">Eco Tetris</h2>
+        <p class="i18n" data-en="Stack eco-blocks and save the Earth!" data-ko="환경 블록을 쌓아 지구를 지켜주세요!">Stack eco-blocks
+          and save the Earth!</p>
+      </div>
+      <div class="game-container">
+        <div class="game-wrapper">
+          <div class="game-info-panel">
+            <div class="info-card card">
+              <h4 class="i18n" data-en="Score" data-ko="점수">Score</h4>
+              <p id="tetris-score">0</p>
+            </div>
+            <div class="info-card card">
+              <h4 class="i18n" data-en="Level" data-ko="레벨">Level</h4>
+              <p id="tetris-level">1</p>
+            </div>
+            <div class="controls-card card">
+              <h4 class="i18n" data-en="Controls" data-ko="조작법">Controls</h4>
+              <ul class="i18n" data-en="<li>← → : Move</li><li>↑ : Rotate</li><li>↓ : Soft Drop</li>"
+                data-ko="<li>← → : 이동</li><li>↑ : 회전</li><li>↓ : 하강</li>">
+                <li>← → : Move</li>
+                <li>↑ : Rotate</li>
+                <li>↓ : Soft Drop</li>
+              </ul>
+            </div>
+          </div>
+          <div class="canvas-container">
+            <canvas id="tetris-canvas" width="240" height="400"></canvas>
+            <div id="game-overlay" class="game-overlay">
+              <button id="start-game-btn" class="cta-button i18n" data-en="Start Game" data-ko="게임 시작">Start
+                Game</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="token-issue" class="token-management fade-in"
+      style="display: none; background-color: var(--off-white);">
+      <div class="section-title">
+        <h2 class="i18n" data-en="Issue Gaia Token" data-ko="가이아 토큰 발행">Issue Gaia Token</h2>
+        <p class="i18n" data-en="Mint new tokens to the distributor wallet" data-ko="분배 지갑으로 새로운 토큰을 발행합니다">Mint new
+          tokens to the distributor wallet</p>
+      </div>
+      <div class="card" style="max-width: 500px; margin: 0 auto; text-align: center;">
+        <div class="input-group">
+          <label for="issue-amount" class="i18n" data-en="Amount (GAIA)" data-ko="발행 수량 (GAIA)">Amount (GAIA)</label>
+          <input type="number" id="issue-amount" class="i18n-placeholder i18n" data-en-placeholder="Enter amount"
+            data-ko-placeholder="수량 입력">
+        </div>
+        <button id="btn-issue-token" class="cta-button i18n" data-en="Issue Token" data-ko="토큰 발행">Issue Token</button>
+        <div id="issue-result" style="margin-top: 1rem; font-weight: bold; color: var(--primary);"></div>
+      </div>
+    </section>
+
+    <section id="token-dist" class="token-management fade-in" style="display: none;">
+      <div class="section-title">
+        <h2 class="i18n" data-en="Distribute Gaia Token" data-ko="가이아 토큰 분배">Distribute Gaia Token</h2>
+        <p class="i18n" data-en="Send tokens from distributor to users" data-ko="분배 지갑에서 사용자에게 토큰을 전송합니다">Send tokens
+          from distributor to users</p>
+      </div>
+      <div class="card" style="max-width: 500px; margin: 0 auto; text-align: center;">
+        <div class="input-group">
+          <label for="dist-address" class="i18n" data-en="Recipient Address" data-ko="받는 사람 주소">Recipient
+            Address</label>
+          <input type="text" id="dist-address" class="i18n-placeholder i18n"
+            data-en-placeholder="Enter Stellar/Pi Address" data-ko-placeholder="지갑 주소 입력">
+        </div>
+        <p class="i18n" data-en="Amount is fixed by system configuration." data-ko="전송 수량은 시스템 설정에 고정되어 있습니다."
+          style="margin-bottom: 1.5rem; color: var(--secondary); text-align: left;">Amount is fixed by system
+          configuration.</p>
+        <button id="btn-dist-token" class="cta-button i18n" data-en="Distribute Token" data-ko="토큰 분배">Distribute
+          Token</button>
+        <div id="dist-result" style="margin-top: 1rem; font-weight: bold; color: var(--primary);"></div>
+      </div>
+    </section>
+
+    <section id="token-transfer" class="token-management fade-in"
+      style="display: none; background-color: var(--off-white);">
+      <div class="section-title">
+        <h2 class="i18n" data-en="Transfer Gaia Token" data-ko="가이아 토큰 전송">Transfer Gaia Token</h2>
+        <p class="i18n" data-en="Send arbitrary amount of tokens to any address" data-ko="원하는 수량의 토큰을 임의의 주소로 전송합니다">
+          Send arbitrary amount of tokens to any address</p>
+      </div>
+      <div class="card" style="max-width: 500px; margin: 0 auto; text-align: center;">
+        <div class="input-group">
+          <label for="transfer-address" class="i18n" data-en="Recipient Address" data-ko="받는 사람 주소">Recipient
+            Address</label>
+          <input type="text" id="transfer-address" class="i18n-placeholder i18n"
+            data-en-placeholder="Enter Stellar/Pi Address" data-ko-placeholder="지갑 주소 입력">
+        </div>
+        <div class="input-group">
+          <label for="transfer-amount" class="i18n" data-en="Amount (GAIA)" data-ko="전송 수량 (GAIA)">Amount (GAIA)</label>
+          <input type="number" id="transfer-amount" class="i18n-placeholder i18n" data-en-placeholder="Enter amount"
+            data-ko-placeholder="수량 입력">
+        </div>
+        <button id="btn-transfer-token" class="cta-button i18n" data-en="Transfer Token" data-ko="토큰 전송">Transfer
+          Token</button>
+        <div id="transfer-result" style="margin-top: 1rem; font-weight: bold; color: var(--primary);"></div>
+      </div>
+    </section>
+
+
+  </main>
+
+  <footer>
+    <p class="i18n" data-en="&copy; 2026 GAIA Project. Powered by Pi Network. All rights reserved."
+      data-ko="&copy; 2026 GAIA Project. Powered by Pi Network. All rights reserved.">&copy; 2026 GAIA Project. Powered
+      by Pi Network. All rights reserved.</p>
+  </footer>
+
+  <script type="module" src="/src/main.js"></script>
+  <script>
+    // Initialize Lucide icons
+    lucide.createIcons();
+  </script>
+</body>
+
+</html>

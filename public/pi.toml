@@ -1,0 +1,24 @@
+# GAIA Token Configuration for Pi Network
+# Domain: test-gaia.gaia101.com
+
+# Documentation: https://developers.stellar.org/docs/issuing-assets/publishing-asset-info
+
+[[CURRENCIES]]
+code = "GAIA"
+issuer = "INSERT_YOUR_ISSUER_ADDRESS_HERE"
+display_decimals = 7
+name = "GAIA Token"
+desc = "Eco-friendly token for the GAIA project on Pi Network"
+conditions = "Eco-mining rewards and governance"
+image = "https://test-gaia.gaia101.com/logo_gaia.png"
+
+[DOCUMENTATION]
+ORG_NAME = "GAIA Project"
+ORG_URL = "https://test-gaia.gaia101.com"
+ORG_DESCRIPTION = "A community-driven eco-friendly project on Pi Network"
+# ORG_D_U_N_S = "" # Optional: D-U-N-S number
+# ORG_OFFICIAL_EMAIL = "contact@gaia101.com"
+
+[[PRINCIPALS]]
+name = "Kyutae"
+email = "gaiaproject101@gmail.com"
