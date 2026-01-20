@@ -21,9 +21,14 @@ document.addEventListener('DOMContentLoaded', () => {
       const targetElement = document.querySelector(targetId);
 
       if (targetElement) {
-        // Auth check removed by user request
-        if (targetId.startsWith('#token-')) {
-          targetElement.style.display = 'block';
+        if (targetId.startsWith('#token-') && targetId !== '#token') { // Exclude general #token intro
+          if (!isAuthenticated) {
+            checkPasswordAndReveal(targetId, targetElement);
+            return; // Stop scroll until authenticated
+          } else {
+            // Already authenticated: just ensure it's visible
+            targetElement.style.display = 'block';
+          }
         }
 
         window.scrollTo({
@@ -34,7 +39,30 @@ document.addEventListener('DOMContentLoaded', () => {
     });
   });
 
-  // Authentication State logic removed
+  // Authentication State
+  let isAuthenticated = false;
+
+  async function checkPasswordAndReveal(targetId, targetElement) {
+    const password = prompt("Enter Admin Password:");
+    if (!password) return;
+
+    try {
+      const result = await callBackend('/api/verify-pwd', { password });
+      if (result.success) {
+        isAuthenticated = true;
+        alert("Authentication Successful!");
+        targetElement.style.display = 'block';
+        window.scrollTo({
+          top: targetElement.offsetTop - 80,
+          behavior: 'smooth'
+        });
+      } else {
+        alert("Incorrect Password!");
+      }
+    } catch (error) {
+      alert("Verification Failed: " + error.message);
+    }
+  }
 
   // Scroll reveal animation
   const observerOptions = {
